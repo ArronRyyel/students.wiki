@@ -12,7 +12,7 @@ The body of the request must be a JSON object containing the following fields:
 #### Example Request:
 ```json
 {
-    "name": "John Doe",
+    "name": "Sean Clavio",
     "age": 25,
     "course": "Computer Science"
 }
