@@ -16,3 +16,11 @@ The body of the request must be a JSON object containing the following fields:
     "age": 25,
     "course": "Computer Science"
 }
+
+
+#### Response:
+{
+    "insertedId": "605c72ef1532072b944f3f8f"
+}
+
+
